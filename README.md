@@ -1,71 +1,46 @@
-<p align="center">
-  <img src="./assets/hero-bhutan.png" width="100%" alt="A traveler looking across the mountains of Bhutan toward a monastery" />
-</p>
+﻿![Signals from Bhutan — a radio telescope above the Himalayas at dusk](assets/observatory.svg)
 
-<h1 align="center">Denyel Chokey Namgyal</h1>
-<p align="center">
-  <strong>Applied AI and backend development in Bhutan</strong><br />
-  <a href="https://www.linkedin.com/in/denyelcnamgyal">LinkedIn</a> ·
-  <a href="https://github.com/denyelcnamgyal42-hash/denyelPortfolio">Portfolio source</a> ·
-  <a href="https://github.com/denyelcnamgyal42-hash?tab=repositories">All repositories</a>
-</p>
+# Denyel Chokey Namgyal
 
-How do you tell which words are Dzongkha and which are English when someone types both in the same alphabet? That's the question behind **DzonglishNLP**, my research into how people write online in Bhutan.
+I'm a final-year Computer Science student at **Gyalpozhing College of Information Technology** in Bhutan. I build Python backends and study how people use Dzongkha and English online.
 
-I'm a final-year Computer Science student at **Gyalpozhing College of Information Technology**. I work on language models and computer vision, and I build Python APIs to put those models to use.
+[LinkedIn](https://www.linkedin.com/in/denyelcnamgyal) · [All repositories](https://github.com/denyelcnamgyal42-hash?tab=repositories) · [Visit the village](#contribution-village)
 
-## Selected work
-
-<p align="center">
-  <img src="./assets/project-language.png" width="32%" alt="" />
-  <img src="./assets/project-vision.png" width="32%" alt="" />
-  <img src="./assets/project-security.png" width="32%" alt="" />
-</p>
+## Inside the station
 
 ### DzonglishNLP
 
-I study how different spellings of the same Dzongkha word affect language identification. I use XLM-R and conditional random fields to label each word in mixed Dzongkha and English text written in the Latin alphabet.
+![A scanner moves across a two-colour waveform](assets/language.svg)
+
+**Where does Dzongkha end and English begin?** In a single message, someone might use the Latin alphabet for both languages and spell the same Dzongkha word two different ways. I use XLM-R and conditional random fields to study how spelling variation affects word-by-word language identification.
 
 ### [JobScout AI](https://github.com/denyelcnamgyal42-hash/JobScout-AI)
 
-I built a backend that collects job listings from Lever and Ashby, removes duplicates and ranks matches using explicit rules. It stores listings in PostgreSQL and supports filtering through an API built with FastAPI.
+[![A cable car crosses the valley. Open the JobScout AI repository.](assets/scout.svg)](https://github.com/denyelcnamgyal42-hash/JobScout-AI)
 
-### Smart Attendance
-
-I built a prototype that uses YOLO to locate faces and FaceNet to recognize them. A Flask dashboard displays attendance records stored in MySQL.
+I built a Python service that collects job listings from Lever and Ashby, checks for duplicates and ranks matches using explicit rules. It stores the listings in PostgreSQL and makes them searchable through FastAPI.
 
 ### [Digital Lab](https://github.com/denyelcnamgyal42-hash/denyelPortfolio)
 
-I designed my portfolio as a research facility in the Himalayas. Visitors can explore the 3D landscape while the navigation and project descriptions stay in HTML.
+[![The lights come on in a mountain observatory. Open the Digital Lab repository.](assets/lab.svg)](https://github.com/denyelcnamgyal42-hash/denyelPortfolio)
 
-<p align="center"><img src="./assets/leaf-divider.svg" width="85%" alt="" /></p>
+My portfolio is a research station tucked into a 3D Himalayan landscape. You can explore the terrain while the navigation and project descriptions stay in HTML.
+
+## Contribution village
+
+[![52 houses showing my GitHub activity over the last 364 days](assets/village.svg)](https://github.com/denyelcnamgyal42-hash#year-list-container)
+
+Each house holds seven days of GitHub activity. Read left to right, then top to bottom within each house. The newest day is in the bottom-right window. Dark windows mark quiet days. Brighter windows mean more contributions.
 
 <details>
-<summary><strong>Tools I use</strong></summary>
+<summary>How the station works</summary>
 
-| Area | Tools |
-| --- | --- |
-| AI and data | Python, PyTorch, TensorFlow, scikit-learn, pandas, NumPy, OpenCV |
-| Retrieval | FAISS, LangChain, OpenAI and Groq APIs |
-| Backend | FastAPI, Flask, Node.js, Express, PostgreSQL, MySQL, MongoDB |
-| Development | Git, Docker, Linux |
-| Security labs | OWASP ZAP, Burp Suite, Nmap, Kali Linux |
+The [observatory](./observatory.cjs) and [project scenes](./station.cjs) are drawn with JavaScript and saved as SVGs. The animations follow your device’s reduced-motion setting.
+
+A [daily workflow](./.github/workflows/village.yml) reads my public GitHub calendar and maps its five activity levels to window colors. The village shows the date range of the last successful update.
 
 </details>
 
-## Get in touch
+---
 
-I'm open to internships, graduate roles and research collaborations in AI, software engineering and cybersecurity. I'd especially like to hear from people building language tools for Bhutan. [Message me on LinkedIn](https://www.linkedin.com/in/denyelcnamgyal).
-
-Outside of code, I enjoy football, anime and travel.
-
-<img src="./assets/sunset.png" width="100%" alt="Sunset over a Himalayan valley" />
-
-<details>
-<summary>Contribution snake</summary>
-<p align="center"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/denyelcnamgyal42-hash/denyelcnamgyal42-hash/output/github-contribution-grid-snake-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/denyelcnamgyal42-hash/denyelcnamgyal42-hash/output/github-contribution-grid-snake.svg" />
-<img src="https://raw.githubusercontent.com/denyelcnamgyal42-hash/denyelcnamgyal42-hash/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="100%" />
-</picture></p>
-</details>
+I'm looking for internships, graduate roles and research collaborations. If you work on low-resource languages or want to build something for Bhutan, [let's talk](https://www.linkedin.com/in/denyelcnamgyal).

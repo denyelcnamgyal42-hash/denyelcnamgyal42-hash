@@ -1,0 +1,28 @@
+name: Refresh contribution village
+on:
+  schedule:
+    - cron: '23 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Draw the latest 52 weeks
+        run: |
+          curl --fail --silent --show-error --location --retry 3 https://github.com/users/denyelcnamgyal42-hash/contributions -o "$RUNNER_TEMP/calendar.html"
+          node station.cjs "$RUNNER_TEMP/calendar.html"
+      - name: Save changes
+        run: |
+          git add assets/village.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh contribution village"
+          git push
