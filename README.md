@@ -1,87 +1,65 @@
 <p align="center">
-  <img src="./assets/hero-bhutan.png" width="100%" alt="Hand-painted anime-inspired Bhutan mountain landscape, monastery, wildflowers, and a traveler" />
+  <img src="./assets/hero-bhutan.png" width="100%" alt="A traveler looking across the mountains of Bhutan toward a monastery" />
 </p>
 
 <h1 align="center">Denyel Chokey Namgyal</h1>
-<p align="center"><b>AI & Data Science · Software Engineering · Cybersecurity</b><br/>Final-year Computer Science student · Bhutan</p>
 <p align="center">
+  <strong>Applied AI and backend development in Bhutan</strong><br />
   <a href="https://www.linkedin.com/in/denyelcnamgyal">LinkedIn</a> ·
-  <a href="https://github.com/denyelcnamgyal42-hash?tab=repositories">Projects</a> ·
-  <a href="https://github.com/denyelcnamgyal42-hash">GitHub</a>
+  <a href="https://github.com/denyelcnamgyal42-hash/denyelPortfolio">Portfolio source</a> ·
+  <a href="https://github.com/denyelcnamgyal42-hash?tab=repositories">All repositories</a>
 </p>
 
-### A little about me
+How do you tell which words are Dzongkha and which are English when someone types both in the same alphabet? That's the question behind **DzonglishNLP**, my research into how people write online in Bhutan.
 
-I study Computer Science at **Gyalpozhing College of Information Technology**. My primary focus is **AI and Data Science**, with a growing interest in **cybersecurity and secure backend systems**.
+I'm a final-year Computer Science student at **Gyalpozhing College of Information Technology**. I work on language models and computer vision, and I build Python APIs to put those models to use.
 
-I like taking ideas beyond notebooks: collecting data, training and evaluating models, building APIs, connecting databases, testing, and deploying something people can actually use. I'm especially interested in **low-resource language technology** and building technology that can benefit Bhutan.
-
-<p align="center"><img src="./assets/leaf-divider.svg" width="85%" alt="" /></p>
-
-### Selected work
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<img src="./assets/project-language.png" width="100%" alt="A peaceful study desk with books and a laptop" />
-<b>DzonglishNLP</b><br/>
-Token-level language identification and spelling variation research for Romanized Dzongkha–English text.<br/><sub>Python · XLM-R · CRF · NLP</sub>
-</td>
-<td width="33%" valign="top">
-<img src="./assets/project-vision.png" width="100%" alt="A telescope in a sunny field" />
-<b>Smart Attendance</b><br/>
-A computer-vision attendance prototype using face detection and recognition, with a web dashboard.<br/><sub>YOLO · FaceNet · Flask · MySQL</sub>
-</td>
-<td width="33%" valign="top">
-<img src="./assets/project-security.png" width="100%" alt="Lantern-lit desk with a notebook and shield emblem" />
-<b>JobScoutAI</b><br/>
-A job aggregation and matching backend with filtering, ranking, and automated tests.<br/><sub>FastAPI · PostgreSQL · Python</sub>
-</td>
-</tr>
-</table>
-
-<sub>Explore the <a href="https://github.com/denyelcnamgyal42-hash?tab=repositories">repositories</a> for implementation details and demos.</sub>
-
-<p align="center"><img src="./assets/leaf-divider.svg" width="85%" alt="" /></p>
-
-### What I bring to a team
-
-- **Applied AI:** model training, evaluation, computer vision, NLP, and retrieval-based applications.
-- **End-to-end development:** Python APIs, relational databases, integration, Docker, Linux, and Git.
-- **Security mindset:** secure coding, basic web security testing, and learning how systems fail.
-- **Working style:** independent learning, analytical problem-solving, and collaborative delivery.
-
-**Currently exploring:** low-resource NLP, reliable LLM applications, and practical application security.
-
-### Tools I reach for
+## Selected work
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,flask,postgres,mysql,docker,linux,git,github&perline=10" alt="Python, PyTorch, FastAPI, Flask, PostgreSQL, MySQL, Docker, Linux, Git, GitHub" />
+  <img src="./assets/project-language.png" width="32%" alt="" />
+  <img src="./assets/project-vision.png" width="32%" alt="" />
+  <img src="./assets/project-security.png" width="32%" alt="" />
 </p>
+
+### DzonglishNLP
+
+I study how different spellings of the same Dzongkha word affect language identification. I use XLM-R and conditional random fields to label each word in mixed Dzongkha and English text written in the Latin alphabet.
+
+### [JobScout AI](https://github.com/denyelcnamgyal42-hash/JobScout-AI)
+
+I built a backend that collects job listings from Lever and Ashby, removes duplicates and ranks matches using explicit rules. It stores listings in PostgreSQL and supports filtering through an API built with FastAPI.
+
+### Smart Attendance
+
+I built a prototype that uses YOLO to locate faces and FaceNet to recognize them. A Flask dashboard displays attendance records stored in MySQL.
+
+### [Digital Lab](https://github.com/denyelcnamgyal42-hash/denyelPortfolio)
+
+I designed my portfolio as a research facility in the Himalayas. Visitors can explore the 3D landscape while the navigation and project descriptions stay in HTML.
+
+<p align="center"><img src="./assets/leaf-divider.svg" width="85%" alt="" /></p>
 
 <details>
-<summary>Other tools and technologies</summary>
+<summary><strong>Tools I use</strong></summary>
 
-| Area | Experience |
-| :-- | :-- |
-| ML & Data | Scikit-learn, TensorFlow, Pandas, NumPy, OpenCV, YOLO |
-| LLM / Retrieval | FAISS, LangChain, OpenAI and Groq APIs |
-| Backend | Node.js, Express, MongoDB |
+| Area | Tools |
+| --- | --- |
+| AI and data | Python, PyTorch, TensorFlow, scikit-learn, pandas, NumPy, OpenCV |
+| Retrieval | FAISS, LangChain, OpenAI and Groq APIs |
+| Backend | FastAPI, Flask, Node.js, Express, PostgreSQL, MySQL, MongoDB |
+| Development | Git, Docker, Linux |
 | Security labs | OWASP ZAP, Burp Suite, Nmap, Kali Linux |
 
 </details>
 
-<p align="center"><img src="./assets/leaf-divider.svg" width="85%" alt="" /></p>
+## Get in touch
 
-### Beyond the screen
+I'm open to internships, graduate roles and research collaborations in AI, software engineering and cybersecurity. I'd especially like to hear from people building language tools for Bhutan. [Message me on LinkedIn](https://www.linkedin.com/in/denyelcnamgyal).
 
-When I'm not working on code, you'll usually find me enjoying **football, anime, or travel**. I value steady progress, curiosity, and making useful things well.
+Outside of code, I enjoy football, anime and travel.
 
-I'm interested in **internships, graduate roles, research collaboration, and meaningful projects** in AI, software development, or security. Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/denyelcnamgyal).
-
-<p align="center">
-  <img src="./assets/sunset.png" width="100%" alt="Warm hand-painted sunset above a Himalayan valley" />
-</p>
+<img src="./assets/sunset.png" width="100%" alt="Sunset over a Himalayan valley" />
 
 <details>
 <summary>Contribution snake</summary>
