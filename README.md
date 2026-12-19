@@ -1,46 +1,37 @@
-﻿![Signals from Bhutan — a radio telescope above the Himalayas at dusk](assets/observatory.svg)
+﻿![Signals from Bhutan — a radio telescope overlooking a Himalayan valley](assets/observatory.svg)
 
-# Denyel Chokey Namgyal
+# Hi, I'm Denyel Chokey Namgyal
 
-I'm a final-year Computer Science student at **Gyalpozhing College of Information Technology** in Bhutan. I build Python backends and study how people use Dzongkha and English online.
+I'm a final-year Computer Science student at **Gyalpozhing College of Information Technology** in Bhutan. I build web APIs in Python and study how people use Dzongkha and English online.
 
-[LinkedIn](https://www.linkedin.com/in/denyelcnamgyal) · [All repositories](https://github.com/denyelcnamgyal42-hash?tab=repositories) · [Visit the village](#contribution-village)
+[LinkedIn](https://www.linkedin.com/in/denyelcnamgyal) · [All repositories](https://github.com/denyelcnamgyal42-hash?tab=repositories)
 
-## Inside the station
+## My projects
 
 ### DzonglishNLP
 
-![A scanner moves across a two-colour waveform](assets/language.svg)
+![A two-color waveform](assets/language.svg)
 
-**Where does Dzongkha end and English begin?** In a single message, someone might use the Latin alphabet for both languages and spell the same Dzongkha word two different ways. I use XLM-R and conditional random fields to study how spelling variation affects word-by-word language identification.
+People often mix Dzongkha and English in a single message and use the same alphabet for both. I study how different spellings of Dzongkha words affect a model’s ability to tell the two languages apart.
 
 ### [JobScout AI](https://github.com/denyelcnamgyal42-hash/JobScout-AI)
 
-[![A cable car crosses the valley. Open the JobScout AI repository.](assets/scout.svg)](https://github.com/denyelcnamgyal42-hash/JobScout-AI)
+[![A cable car above a mountain valley](assets/scout.svg)](https://github.com/denyelcnamgyal42-hash/JobScout-AI)
 
-I built a Python service that collects job listings from Lever and Ashby, checks for duplicates and ranks matches using explicit rules. It stores the listings in PostgreSQL and makes them searchable through FastAPI.
+I built a tool that collects job listings from Lever and Ashby, removes duplicates and ranks jobs by how well they match your preferences. It uses FastAPI and PostgreSQL.
 
 ### [Digital Lab](https://github.com/denyelcnamgyal42-hash/denyelPortfolio)
 
-[![The lights come on in a mountain observatory. Open the Digital Lab repository.](assets/lab.svg)](https://github.com/denyelcnamgyal42-hash/denyelPortfolio)
+[![A mountain research station at dusk](assets/lab.svg)](https://github.com/denyelcnamgyal42-hash/denyelPortfolio)
 
-My portfolio is a research station tucked into a 3D Himalayan landscape. You can explore the terrain while the navigation and project descriptions stay in HTML.
+I built my portfolio as a 3D research station in the Himalayas. You can explore the landscape or use the menu to jump straight to a project.
 
-## Contribution village
+## My GitHub activity
 
-[![52 houses showing my GitHub activity over the last 364 days](assets/village.svg)](https://github.com/denyelcnamgyal42-hash#year-list-container)
+![A village showing 52 weeks of GitHub contributions](assets/village.svg)
 
-Each house holds seven days of GitHub activity. Read left to right, then top to bottom within each house. The newest day is in the bottom-right window. Dark windows mark quiet days. Brighter windows mean more contributions.
+Each house represents a week. Each window is a day. Brighter windows mean more contributions. The newest day is at the bottom right.
 
-<details>
-<summary>How the station works</summary>
+## Get in touch
 
-The [observatory](./observatory.cjs) and [project scenes](./station.cjs) are drawn with JavaScript and saved as SVGs. The animations follow your device’s reduced-motion setting.
-
-A [daily workflow](./.github/workflows/village.yml) reads my public GitHub calendar and maps its five activity levels to window colors. The village shows the date range of the last successful update.
-
-</details>
-
----
-
-I'm looking for internships, graduate roles and research collaborations. If you work on low-resource languages or want to build something for Bhutan, [let's talk](https://www.linkedin.com/in/denyelcnamgyal).
+I'm open to internships, graduate roles and research collaborations. If you're working on language tools for Bhutan, I'd love to hear from you. [Message me on LinkedIn](https://www.linkedin.com/in/denyelcnamgyal).

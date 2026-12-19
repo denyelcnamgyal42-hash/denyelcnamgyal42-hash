@@ -7,12 +7,8 @@ let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" vie
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#100e35"/><stop offset=".43" stop-color="#472777"/><stop offset=".7" stop-color="#ee637f"/><stop offset=".88" stop-color="#ffbc78"/></linearGradient>
 <style>
 @media (prefers-reduced-motion:no-preference){
-.star{animation:blink 3s infinite alternate}
-.wave{animation:signal 4s infinite}
-.meteor{animation:fly 9s infinite}
-@keyframes blink{to{opacity:.15}}
-@keyframes signal{0%,58%,100%{opacity:0}20%{opacity:1}}
-@keyframes fly{0%{opacity:0;transform:translate(55px,-22px)}6%{opacity:1}14%,100%{opacity:0;transform:translate(-45px,18px)}}
+.wave{animation:signal 8s ease-in-out infinite}
+@keyframes signal{0%,65%,100%{opacity:.55}82%{opacity:.85}}
 }
 </style></defs>
 <rect width="400" height="140" fill="url(#sky)"/>
@@ -23,12 +19,9 @@ function rect(x,y,w,h,c,attr=''){
 for(let i=0;i<150;i++){
   const x=Math.floor(random()*400), y=Math.floor(random()*70)
   if(x<202 && y>17) continue
-  svg+=`<g class="star" style="animation-delay:-${i%31/10}s">`
   rect(x,y,1,1,'#feeef6')
   if(i%12===0){rect(x-1,y,3,1,'#fff');rect(x,y-1,1,3,'#fff')}
-  svg+='</g>'
 }
-svg+='<path class="meteor" opacity="0" stroke="#fff" d="M213 37l15 -6"/>'
 for(let y=-25;y<=25;y++){
   if(y>4 && y%5===0) continue
   const r=Math.round(Math.sqrt(650-y*y))
@@ -51,7 +44,7 @@ function ridge(points,base,light){
 ridge([[0,91],[32,106],[82,86],[120,105],[172,89],[189,96],[221,68],[237,86],[249,79],[281,104],[340,71],[360,83],[400,62]],'#733d87','#ff9e97')
 ridge([[0,105],[43,93],[108,120],[157,102],[180,108],[209,94],[241,115],[282,89],[305,105],[400,84]],'#392564','#985189')
 ridge([[0,114],[96,129],[165,118],[202,128],[288,103],[353,105],[400,95]],'#201842',null)
-for(let i=0;i<115;i++)rect(Math.floor(random()*260),124+Math.floor(random()*14),1,1,'#ffae71','class="star"')
+for(let i=0;i<115;i++)rect(Math.floor(random()*260),124+Math.floor(random()*14),1,1,'#ffae71')
 ridge([[0,120],[100,143],[193,149],[270,118],[290,115],[365,113],[400,104]],ink,null)
 function pine(x,y,h){
   rect(x,y,1,h,ink)
@@ -72,7 +65,7 @@ svg+=`</g>
 <path fill="#fd98ac" d="M291 78l57-45-54 47z"/>
 <path fill="none" stroke="${ink}" stroke-width="1.8" d="M298 72l2-39 40 9M300 33l21 25"/>
 <circle cx="300" cy="33" r="4"/>
-<circle cx="299" cy="32" r="2" fill="#ffcd88" class="star"/>
+<circle cx="299" cy="32" r="2" fill="#ffcd88"/>
 </g>
 <g fill="none" stroke="#79fff2" stroke-width="1.6" stroke-linecap="round">`
 for(let i=1;i<=3;i++){

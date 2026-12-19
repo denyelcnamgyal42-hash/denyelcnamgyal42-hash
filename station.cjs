@@ -9,18 +9,6 @@ function save(name,title,h,content){
  const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1248" height="${3*h}" viewBox="0 0 416 ${h}" shape-rendering="crispEdges">
 <title>${title}</title>
 <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#100e35"/><stop offset=".65" stop-color="#562e82"/><stop offset="1" stop-color="#f56987"/></linearGradient></defs>
-<style>
-@media (prefers-reduced-motion:no-preference){
-.scan{animation:scan 6s linear infinite alternate}
-@keyframes scan{to{transform:translateX(342px)}}
-.car{animation:ride 14s ease-in-out infinite alternate}
-@keyframes ride{to{transform:translate(288px,-18px)}}
-.glow{animation:glow 3s ease-in-out infinite alternate}
-@keyframes glow{to{opacity:.3}}
-.cloud{animation:drift 12s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translateX(42px)}}
-}
-</style>
 ${box(0,0,416,h,'url(#sky)')}${sky}
 ${content}
 </svg>\n`
@@ -46,7 +34,7 @@ function projects(){
  const car=box(53,21,2,6,ink)+box(44,26,20,12,ink)+box(45,27,18,9,pink)+box(47,28,6,5,'#fff2cd')+box(55,28,6,5,'#fff2cd')
  save('scout','JobScout — a cable car crosses the valley',48,
  peaks(12,'#754587',11)+peaks(23,'#392564',0)+peaks(35,ink,9)+
- path('M0 24L416 -2v1L0 25Z',ink)+group('car',car)+
+ path('M0 24L416 -2v1L0 25Z',ink)+`<g transform="translate(144 -9)">${car}</g>`+
  repeat(2,i=>box(24+355*i,0,4,48,ink)+box(18+355*i,1,16,3,ink)))
  const dome=path('M177 34v-9h3v-6h4v-5h6v-4h9V7h18v3h9v4h6v5h4v6h3v9Z',ink)
  save('lab','Digital Lab — mountain research station at twilight',48,
