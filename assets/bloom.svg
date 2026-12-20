@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #bloom { transform-origin: 50px 50px; animation: unfold 7s ease-in-out infinite alternate; }
+      @keyframes unfold { to { transform: rotate(30deg) scale(.88); } }
+    }
+  </style>
+  <defs>
+    <g id="pair">
+      <ellipse cx="50" cy="25" rx="8" ry="21"/>
+      <ellipse cx="50" cy="75" rx="8" ry="21"/>
+    </g>
+  </defs>
+  <g id="bloom">
+    <g fill="#7867dd">
+      <use href="#pair"/>
+      <use href="#pair" transform="rotate(60 50 50)"/>
+      <use href="#pair" transform="rotate(120 50 50)"/>
+    </g>
+    <g fill="#ac9bff">
+      <use href="#pair" transform="rotate(30 50 50)"/>
+      <use href="#pair" transform="rotate(90 50 50)"/>
+      <use href="#pair" transform="rotate(150 50 50)"/>
+    </g>
+  </g>
+  <circle cx="50" cy="50" r="11" fill="#ffb44d"/>
+</svg>
