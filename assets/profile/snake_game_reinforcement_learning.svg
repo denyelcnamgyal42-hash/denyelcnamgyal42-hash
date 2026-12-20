@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="185" viewBox="0 0 440 185">
+<title>Snake — Train an agent to play Snake by learning from each game. Reinforcement learning</title><rect width="100%" height="100%" fill="#100e35"/>
+<rect x="18" y="5" width="404" height="175" rx="10" fill="#1c1941" stroke="#463f75"/>
+ <g transform="translate(36 23)"><path d="M3 25h21v-9H7V6h13M26 4h3v3h-3Z" stroke="#b99cff" stroke-width="2.4" fill="none"/></g><text x="82" y="48" fill="#faf5ff" font-family="Arial,sans-serif" font-size="25" font-weight="700">Snake</text><path d="M382 46l15-15m-14 0h14v14" stroke="#b99cff" stroke-width="2" fill="none"/><text x="38" y="91" fill="#c2bfdf" font-family="Arial,sans-serif" font-size="20" font-weight="400">Train an agent to play Snake</text><text x="38" y="117" fill="#c2bfdf" font-family="Arial,sans-serif" font-size="20" font-weight="400">by learning from each game.</text><text x="38" y="156" fill="#b99cff" font-family="Consolas,monospace" font-size="16" font-weight="400">Reinforcement learning</text>
+</svg>
